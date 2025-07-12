@@ -2,7 +2,7 @@
 
 A modern, beautiful web interface for managing WireGuard VPN servers with comprehensive backend integration. Built with React, TypeScript, and a powerful Python FastAPI backend.
 
-![Candy Panel Dashboard](https://via.placeholder.com/800x400/0a0a0a/ffffff?text=Candy+Panel+Dashboard)
+![Candy Panel Dashboard](https://github.com/AmiRCandy/Candy-Panel/blob/15d1fa6852bb187ccbfcc5712c481cc3d00235cc/image.png)
 
 ## ✨ Features
 
@@ -19,13 +19,13 @@ A modern, beautiful web interface for managing WireGuard VPN servers with compre
 
 ## 🚀 Quick Start
 
-### 🚀 One command install
+### 🚀 One line command install
 
 ```bash
-sudo bash -c "$(curl -fsSL https://raw.githubusercontent.com/AmiRCandy/Candy-Panel/main/install.sh)"
+sudo bash -c "$(curl -fsSL https://raw.githubusercontent.com/AmiRCandy/Candy-Panel/main/setup.sh)"
 ```
-- Panel Port : 3446
-- API Port : 3446
+- Panel Default Port : 3446
+- API Default Port : 3446
 
 ### Prerequisites
 
@@ -171,16 +171,20 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 
 ## 🗺️ Roadmap
 
-- [ ] Telegram bot integration for automated sales
-- [ ] Auto Tunnel installation for both servers
+- [x] Telegram bot integration for automated sales
 - [ ] IPV6 Support
 - [ ] Advanced analytics and reporting
 - [ ] Docker containerization
-- [ ] Manual Port for panel and api
+- [x] Manual Port for panel and api
 - [ ] Automatic tunnel installation
 - [ ] Theme customization
 
 ---
+## Credits
+
+Thanks to [@Byte-Aura](https://github.com/Byte-Aura) for help with planning and testing.
+
+
 
 <div align="center">
   <p>Built with 💜 for WireGuard Enthusiasts</p>
